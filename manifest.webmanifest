@@ -1,0 +1,53 @@
+{
+    "name": "Run AI FX Engine for Quantem queen",
+    "short_name": "CRK6MFAS",
+    "description": "Custom EA Behavior Simulator shortcode launcher. Shortcode: [ea_sim_crk6mfas].",
+    "start_url": "https://insfra.co/wpea/ea-behavior-simulator/crk6mfas/?ea_sim_page=ea_selection",
+    "scope": "https://insfra.co/wpea/ea-behavior-simulator/crk6mfas/",
+    "id": "https://insfra.co/wpea/ea-behavior-simulator/crk6mfas/",
+    "display": "fullscreen",
+    "display_override": [
+        "fullscreen",
+        "standalone",
+        "minimal-ui"
+    ],
+    "orientation": "any",
+    "background_color": "#0f1729",
+    "theme_color": "#312e81",
+    "categories": [
+        "finance",
+        "productivity"
+    ],
+    "icons": [
+        {
+            "src": "https://insfra.co/wpea/ea-behavior-simulator/crk6mfas/?i=EA&s=358&v=58ebf177e477&pwa_icon=32",
+            "sizes": "32x32",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "https://insfra.co/wpea/ea-behavior-simulator/crk6mfas/?i=EA&s=358&v=58ebf177e477&pwa_icon=180",
+            "sizes": "180x180",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "https://insfra.co/wpea/ea-behavior-simulator/crk6mfas/?i=EA&s=358&v=58ebf177e477&pwa_icon=192",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "https://insfra.co/wpea/ea-behavior-simulator/crk6mfas/?i=EA&s=358&v=58ebf177e477&pwa_icon=512",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "https://insfra.co/wpea/ea-behavior-simulator/crk6mfas/?i=EA&s=358&v=58ebf177e477&pwa_icon=512&maskable=1",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
